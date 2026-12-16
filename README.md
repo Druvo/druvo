@@ -1,54 +1,34 @@
-<a href="https://github.com/druvo"><img width="100%" height="auto" src="img.jpg" alt="Zahid Hasan, programmer" /></a>
+# Hi, I'm Zahid Hasan
 
-<a href="https://www.facebook.com/zhdruvo" target="_blank"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?&style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
-[![Twitter](https://img.shields.io/badge/-Twitter-222222?style=flat-square&logo=twitter&logoColor=white&link=https://twitter.com/Druvo100/)](https://twitter.com/Druvo100/)
-<a href="https://www.linkedin.com/in/zhdruvo" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-[![Stack Overflow](https://img.shields.io/badge/-Stack%20Overflow-222222?style=flat-square&logo=stack-overflow&logoColor=white&link=https://stackoverflow.com/users/9603488/druvo?tab=profile)](https://stackoverflow.com/users/9603488/druvo?tab=profile)
-<a href="https://www.instagram.com/zhdruvo" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:zhdruvo@gmail.com)](mailto:zhdruvo@gmail.com)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&link=https://github.com/druvo/)](https://github.com/druvo/)
+**Senior Software Engineer at BJIT in Dhaka.** I build backends: APIs, services and the data under them, mostly with C# / ASP.NET Core and Python / Django.
 
-Experienced with all stages of the development cycle for dynamic web projects and Windows applications, including developing and implementing REST and SOAP APIs.
+At BJIT I lead the backend API team for a meter reading application. Since 2018 I have worked on mobile recharge, e-commerce, government and utility systems.
 
-🌐 **Portfolio and resume:** [druvo.github.io](https://druvo.github.io)
+[Portfolio & résumé](https://druvo.github.io) · [LinkedIn](https://www.linkedin.com/in/zhdruvo) · [Email](mailto:zhdruvo@gmail.com)
 
-## Skills
+## Featured: StillOpen
 
-- **Languages:** C#, Python, JavaScript, TypeScript, SQL
-- **Backend:** ASP.NET Core, ASP.NET MVC, Entity Framework, Django, Django REST Framework, WCF
-- **Frontend and mobile:** Blazor, Next.js, React Native, HTML, CSS, Bootstrap
-- **Desktop:** WPF, WinForms, Windows Services
-- **Databases:** MS SQL Server, PostgreSQL, MySQL, SQLite
-- **Tools:** Docker, GitHub, VS Code, PyCharm, Postman, SoapUI, SSMS, MySQL Workbench, IIS, AWS, VirtualBox, PuTTY
+**[StillOpen](https://github.com/Druvo/stillopen)** is an open-source, self-hosted job search. It finds openings across company career pages and job boards, checks which are still open, tailors your CV with a fact check and tracks your applications. Django · PostgreSQL · MCP · Apache-2.0
 
-## About me 
+[Try it live](https://stillopen.rnd.place) · [Source](https://github.com/Druvo/stillopen) · If it helps you, a ⭐ helps other job seekers find it.
 
-:heart: Programming | :black_heart: Music | :blue_heart: Traveling
-- 🔭 Currently working on web applications with .NET and Next.js
-- 🌱 Always learning, and love to try new tech
-- 💬 Ask me about anything tech related, I am happy to help
-- 📫 Feel free to ping me on <a href="https://www.linkedin.com/in/zhdruvo" target="_blank">LinkedIn</a>
-- ⚡️ Fun fact: I’m a huge Web series fan 
+<a href="https://github.com/Druvo/stillopen"><img src="https://raw.githubusercontent.com/Druvo/stillopen/main/docs/images/demo-app.gif" width="720" alt="StillOpen dashboard, board and tailored CV, shown with demo data"></a>
 
-<table border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td>
-      
-![Druvo's GitHub stats](https://github-readme-stats.vercel.app/api?username=druvo&show_icons=true&hide_border=true&theme=vision-friendly-dark)
+## Other projects
 
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=druvo&hide_border=true&theme=vision-friendly-dark" alt="Druvo's GitHub streak">   
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [AiPulse](https://github.com/Druvo/AiPulse) ([live](https://aipulse.druvium.xyz)) | Self-hosted dashboard for keeping up with AI news and tools | ASP.NET Core, Blazor |
+| [bangladesh](https://github.com/Druvo/Bangladesh) ([PyPI](https://pypi.org/project/bangladesh/)) | Divisions, districts, thanas and postcodes of Bangladesh | Python |
 
-</td>
-<td>
-      
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=druvo&langs_count=10&hide_border=true&theme=vision-friendly-dark)](https://github.com/druvo?tab=repositories)
+## Toolbox
 
-</td>
-  </tr>
-</table>
+- **Backend:** C#, ASP.NET Core, Entity Framework Core, SignalR, Python, Django
+- **Architecture:** Microservices, Clean Architecture, DDD, Ocelot API Gateway, OAuth2 / JWT
+- **Data:** MS SQL Server, PostgreSQL, MySQL, SQLite
+- **Delivery:** Docker, Jenkins, Argo CD, SonarQube, AWS, Azure
+- **Front end and desktop:** Blazor, JavaScript, Bootstrap, WPF
 
-<a href="https://github.com/antonkomarev/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=druvo" alt="Profile views">
-</a>
+## Get in touch
 
-[![GitHub followers](https://img.shields.io/github/followers/druvo?label=Follow&style=social)](https://github.com/druvo) 
+Have a backend that needs building, or an idea for StillOpen? [Email me](mailto:zhdruvo@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/zhdruvo).
