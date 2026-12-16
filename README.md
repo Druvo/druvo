@@ -1,10 +1,21 @@
+<a href="https://druvo.github.io"><img width="100%" src="img.jpg" alt="Zahid Hasan, programmer" /></a>
+
 # Hi, I'm Zahid Hasan
 
 **Senior Software Engineer at BJIT in Dhaka.** I build backends: APIs, services and the data under them, mostly with C# / ASP.NET Core and Python / Django.
 
 At BJIT I lead the backend API team for a meter reading application. Since 2018 I have worked on mobile recharge, e-commerce, government and utility systems.
 
-[Portfolio & résumé](https://druvo.github.io) · [LinkedIn](https://www.linkedin.com/in/zhdruvo) · [Email](mailto:zhdruvo@gmail.com)
+[Portfolio & résumé](https://druvo.github.io) · [LinkedIn](https://www.linkedin.com/in/zhdruvo) · [Stack Overflow](https://stackoverflow.com/users/9603488/druvo) · [X](https://x.com/zhdruv0) · [Facebook](https://www.facebook.com/zhdruvo) · [Instagram](https://www.instagram.com/zhdruvo) · [Email](mailto:zhdruvo@gmail.com)
+
+## About me
+
+❤️ Programming · 🖤 Music · 💙 Traveling
+
+- 🔭 Working on web applications with .NET and Next.js
+- 🌱 Always learning, and love to try new tech
+- 💬 Ask me about anything tech related, I am happy to help
+- ⚡ Fun fact: I'm a huge web series fan
 
 ## Featured: StillOpen
 
@@ -21,13 +32,16 @@ At BJIT I lead the backend API team for a meter reading application. Since 2018 
 | [AiPulse](https://github.com/Druvo/AiPulse) ([live](https://aipulse.druvium.xyz)) | Self-hosted dashboard for keeping up with AI news and tools | ASP.NET Core, Blazor |
 | [bangladesh](https://github.com/Druvo/Bangladesh) ([PyPI](https://pypi.org/project/bangladesh/)) | Divisions, districts, thanas and postcodes of Bangladesh | Python |
 
-## Toolbox
+## Skills
 
-- **Backend:** C#, ASP.NET Core, Entity Framework Core, SignalR, Python, Django
+- **Languages:** C#, Python, JavaScript, TypeScript, SQL
+- **Backend:** ASP.NET Core, ASP.NET MVC, Entity Framework Core, SignalR, Django, Django REST Framework, WCF
 - **Architecture:** Microservices, Clean Architecture, DDD, Ocelot API Gateway, OAuth2 / JWT
-- **Data:** MS SQL Server, PostgreSQL, MySQL, SQLite
-- **Delivery:** Docker, Jenkins, Argo CD, SonarQube, AWS, Azure
-- **Front end and desktop:** Blazor, JavaScript, Bootstrap, WPF
+- **Frontend and mobile:** Blazor, Next.js, React Native, HTML, CSS, Bootstrap
+- **Desktop:** WPF, WinForms, Windows Services
+- **Databases:** MS SQL Server, PostgreSQL, MySQL, SQLite
+- **Delivery:** Docker, Jenkins, Argo CD, SonarQube, AWS, Azure, IIS
+- **Tools:** Visual Studio, VS Code, PyCharm, Postman, SoapUI, SSMS, MySQL Workbench, VirtualBox, PuTTY
 
 ## Get in touch
 
