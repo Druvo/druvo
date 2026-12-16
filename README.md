@@ -29,7 +29,7 @@ At BJIT I lead the backend API team for a meter reading application. Since 2018 
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [AiPulse](https://github.com/Druvo/AiPulse) ([live](https://aipulse.druvium.xyz)) | Self-hosted dashboard for keeping up with AI news and tools | ASP.NET Core, Blazor |
+| [AiPulse](https://github.com/Druvo/AiPulse) ([live](https://aipulse.rnd.place)) | Self-hosted dashboard for keeping up with AI news and tools | ASP.NET Core, Blazor |
 | [bangladesh](https://github.com/Druvo/Bangladesh) ([PyPI](https://pypi.org/project/bangladesh/)) | Divisions, districts, thanas and postcodes of Bangladesh | Python |
 
 ## Skills
