@@ -4,7 +4,7 @@
 
 **Senior Software Engineer at BJIT in Dhaka.** I build backends: APIs, services and the data under them, mostly with C# / ASP.NET Core and Python / Django.
 
-At BJIT I lead the backend API team for a meter reading application. Since 2018 I have worked on mobile recharge, e-commerce, government and utility systems.
+At BJIT I currently build the ASP.NET Core backend of an enterprise platform, and before that I led backend API development for a meter reading application. Since 2018 I have worked on mobile recharge, e-commerce, government and utility systems.
 
 [Portfolio & résumé](https://druvo.github.io) · [LinkedIn](https://www.linkedin.com/in/zhdruvo) · [Stack Overflow](https://stackoverflow.com/users/9603488/druvo) · [X](https://x.com/zhdruv0) · [Facebook](https://www.facebook.com/zhdruvo) · [Instagram](https://www.instagram.com/zhdruvo) · [Email](mailto:zhdruvo@gmail.com)
 
